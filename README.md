@@ -97,11 +97,11 @@ Saturation current is given as :
 
           Next is the simulation command step which is used to describe how to apply the voltages and the sweep of Vgs and Vds.
 
-<img width="806" height="576" alt="Screenshot 2025-10-17 221325" src="https://github.com/user-attachments/assets/47d5ca95-9f4a-42c7-a1bb-08f431f813da" />
-<img width="800" height="296" alt="Screenshot 2025-10-17 222003" src="https://github.com/user-attachments/assets/237c1986-ad7d-4ffa-9c84-4c2ee053d3ac" />
+<img width="1319" height="610" alt="Screenshot 2025-10-18 225727" src="https://github.com/user-attachments/assets/9925a14d-4627-42b4-b90e-d85f874a13f5" />
+<img width="1295" height="590" alt="Screenshot 2025-10-18 225917" src="https://github.com/user-attachments/assets/4f5d453d-1d2f-4025-a8cb-cf96ece4acec" />
+<img width="1311" height="575" alt="Screenshot 2025-10-18 230321" src="https://github.com/user-attachments/assets/0665e82c-5794-4687-898a-4836f0a6fc55" />
+<img width="1286" height="602" alt="Screenshot 2025-10-18 230738" src="https://github.com/user-attachments/assets/73f8c3e7-5843-4c24-8f6e-7a51eaa1fe6f" />
 
-<img width="1604" height="774" alt="Screenshot 2025-10-17 222205" src="https://github.com/user-attachments/assets/60004206-3d82-44cf-beaf-6beecf4e30e5" />
-<img width="1168" height="842" alt="Screenshot 2025-10-17 222333" src="https://github.com/user-attachments/assets/fd439eba-edae-4008-a801-2dc0f5a58597" />
 <img width="1711" height="1005" alt="Screenshot 2025-10-17 222430" src="https://github.com/user-attachments/assets/7a6db1dc-49bb-49c4-8aff-5b9b3ff93e34" />
 <img width="421" height="248" alt="Screenshot 2025-10-17 222452" src="https://github.com/user-attachments/assets/588d40c8-5912-4cf3-9384-99e395093523" />
 
@@ -152,7 +152,7 @@ The fall delay is the time it takes for the output to fall from a logic HIGH (1)
 
 The transient analysis is done where we apply the Pulse at the Vin. This is used to calcyate the rise and the fall delay.
 
-<img width="589" height="554" alt="Screenshot 2025-10-18 100253" src="https://github.com/user-attachments/assets/faa6d174-59c7-4cc8-bbc2-4e268063718d" />
+ <img width="1285" height="591" alt="Screenshot 2025-10-18 230853" src="https://github.com/user-attachments/assets/23a71bdf-769c-42c4-a364-d0ab649bc0d1" />
 <img width="1723" height="1003" alt="Screenshot 2025-10-18 100549" src="https://github.com/user-attachments/assets/2c924097-11c7-4955-8b48-2bc5d4fb6f66" />
 <img width="523" height="445" alt="Screenshot 2025-10-18 100637" src="https://github.com/user-attachments/assets/5cd4fa0d-7b78-4940-8217-8be45be9d9ad" />
 
@@ -241,5 +241,4 @@ The Switching threshold for this graph is:
 
 
   ### Acknowledgement
-
-  I'm very grateful to VSD team for this learning tapeout chip program of RISC-V
+ I would like to express my heartfelt gratitude to the VSD team for providing me with the  opportunity to participate in the RISC-V Tapeout Chip Program
